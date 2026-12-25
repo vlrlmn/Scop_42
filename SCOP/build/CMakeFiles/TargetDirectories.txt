@@ -1,0 +1,4 @@
+/Users/lomakinavaleria/Desktop/portfolio/SCOP/build/CMakeFiles/glad.dir
+/Users/lomakinavaleria/Desktop/portfolio/SCOP/build/CMakeFiles/scop.dir
+/Users/lomakinavaleria/Desktop/portfolio/SCOP/build/CMakeFiles/edit_cache.dir
+/Users/lomakinavaleria/Desktop/portfolio/SCOP/build/CMakeFiles/rebuild_cache.dir

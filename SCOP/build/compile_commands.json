@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/lomakinavaleria/Desktop/portfolio/SCOP/build",
+  "command": "/usr/bin/cc  -I/Users/lomakinavaleria/Desktop/portfolio/SCOP/include  -arch arm64 -o CMakeFiles/glad.dir/src/glad.c.o -c /Users/lomakinavaleria/Desktop/portfolio/SCOP/src/glad.c",
+  "file": "/Users/lomakinavaleria/Desktop/portfolio/SCOP/src/glad.c",
+  "output": "CMakeFiles/glad.dir/src/glad.c.o"
+},
+{
+  "directory": "/Users/lomakinavaleria/Desktop/portfolio/SCOP/build",
+  "command": "/usr/bin/c++ -DGL_SILENCE_DEPRECATION -I/Users/lomakinavaleria/Desktop/portfolio/SCOP/include -isystem /opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -std=gnu++17 -arch arm64 -o CMakeFiles/scop.dir/src/main.cpp.o -c /Users/lomakinavaleria/Desktop/portfolio/SCOP/src/main.cpp",
+  "file": "/Users/lomakinavaleria/Desktop/portfolio/SCOP/src/main.cpp",
+  "output": "CMakeFiles/scop.dir/src/main.cpp.o"
+}
+]
