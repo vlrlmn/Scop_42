@@ -1,8 +1,6 @@
 #include "scop.hpp"
 #include "objFileParse.hpp"
 
-ObjParser parser = parser.load(argv[1]);
-
 void onResize(GLFWwindow* window, int width, int height) {
     (void)window;
     glViewport(0, 0, width, height);
@@ -17,11 +15,23 @@ void onKey(GLFWwindow* window, int key, int scancode, int action, int mods) {
 
 int main(int argc, char** argv) {
 
-    if (argc != 1) {
+    if (argc != 2) {
         std::cerr << "Min 2 args" << std::endl;
         return -1;
     }
 
+
+    ObjParser parser;
+    ObjParser model;
+
+    try {
+        model = parser.load(argv[1]);
+    }
+    catch(std::exception& error) {
+        std::cerr << error.what() << std::endl;
+        return 1;
+    }
+    
     if (!glfwInit()) {
         std::cerr << "Error init window" << std::endl;
         return -1;

@@ -2,6 +2,9 @@
 #define FILE_PARSE_HPP
 
 #include <vector>
+#include <string>
+#include <sstream>
+#include <fstream>
 
 struct VertexPosition {
     float x;
@@ -48,8 +51,8 @@ class ObjParser {
     public:
         ObjModel load(const std::string& fileName) const;
     private:
-        void readLine( std::string line, ObjModel& model) const;
-        Face readFace(std::istringstream& model) const;
+        void parseLine( std::string line, ObjModel& model) const;
+        Face readFace(std::istringstream& words, const ObjModel &model) const;
         FaceCorner readFaceCorner(const std::string& token, const ObjModel& model) const;
 };
 
