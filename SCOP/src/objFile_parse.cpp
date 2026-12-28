@@ -48,9 +48,25 @@ void ObjParser::parseLine( std::string line, ObjModel& model) const{
 }
 
 Face ObjParser::readFace(std::istringstream& words, const ObjModel &model) const {
+    Face face;
+    std::string token;
 
+    while (words >> token) {
+        if (token[0] == '#')
+            break;
+        
+        FaceCorner corner = readFaceCorner(token, model);
+
+        face.faceCorner.push_back(corner);
+    }
+    if (face.faceCorner.size() < 3)
+        throw std::runtime_error("Invalid face");
+
+    return face;
 }
 
 FaceCorner ObjParser::readFaceCorner(const std::string& token, const ObjModel& model) const {
-    
+    FaceCorner corner;
+
+    return corner;
 }
